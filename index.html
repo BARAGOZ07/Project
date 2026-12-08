@@ -73,17 +73,73 @@
       <div class="search-results" id="searchResults" aria-live="polite"></div>
     </section>
 
-    <section class="destinations section-wrap" id="destinations">
-      <div class="section-topline"><span class="section-kicker">ВДОХНОВЛЯЙСЯ</span><a class="text-link" href="#offers">Все направления <span>↗</span></a></div>
-      <div class="section-title-row"><div><h2>Мир ждёт тебя</h2><p>Города, в которые хочется возвращаться.</p></div><div class="slider-controls"><button type="button" id="slidePrev" aria-label="Предыдущие направления">←</button><button type="button" id="slideNext" aria-label="Следующие направления">→</button></div></div>
-      <div class="destination-track" id="destinationTrack">
-        <article class="destination-card destination-paris"><div class="destination-photo-placeholder">PARIS</div><div class="destination-info"><div><h3>Париж</h3><p>Франция · Город романтики</p></div><span>от 15 000 ₽</span></div></article>
-        <article class="destination-card destination-rome"><div class="destination-photo-placeholder">ROME</div><div class="destination-info"><div><h3>Рим</h3><p>Италия · История на каждом шагу</p></div><span>от 18 000 ₽</span></div></article>
-        <article class="destination-card destination-tokyo"><div class="destination-photo-placeholder">TOKYO</div><div class="destination-info"><div><h3>Токио</h3><p>Япония · Город контрастов</p></div><span>от 35 000 ₽</span></div></article>
-        <article class="destination-card destination-istanbul"><div class="destination-photo-placeholder">ISTANBUL</div><div class="destination-info"><div><h3>Стамбул</h3><p>Турция · Между двух миров</p></div><span>от 12 000 ₽</span></div></article>
-      </div>
-      <p class="photo-note">Фотографии направлений можно будет добавить в папку <code>img</code> на следующем этапе.</p>
-    </section>
+   ```html
+<section class="destinations section-wrap" id="destinations">
+    <div class="section-topline">
+        <span class="section-kicker">ВДОХНОВЛЯЙСЯ</span>
+        <a class="text-link" href="#offers">Все направления <span>↗</span></a>
+    </div>
+
+    <div class="section-title-row">
+        <div>
+            <h2>Мир ждёт тебя</h2>
+            <p>Города, в которые хочется возвращаться.</p>
+        </div>
+        <div class="slider-controls">
+            <button type="button" id="slidePrev" aria-label="Предыдущие направления">←</button>
+            <button type="button" id="slideNext" aria-label="Следующие направления">→</button>
+        </div>
+    </div>
+
+    <div class="destination-track" id="destinationTrack">
+
+        <article class="destination-card destination-paris">
+            <img class="destination-photo" src="img/ejfeleva_bashnia_parizh_frantsiia_122444_3840x2400.jpg" alt="Париж">
+            <div class="destination-info">
+                <div>
+                    <h3>Париж</h3>
+                    <p>Франция · Город романтики</p>
+                </div>
+                <span>от 15 000 ₽</span>
+            </div>
+        </article>
+
+        <article class="destination-card destination-rome">
+            <img class="destination-photo" src="img/293485-3840x2160-desktop-4k-rome-background-image.jpg" alt="Рим">
+            <div class="destination-info">
+                <div>
+                    <h3>Рим</h3>
+                    <p>Италия · История на каждом шагу</p>
+                </div>
+                <span>от 18 000 ₽</span>
+            </div>
+        </article>
+
+        <article class="destination-card destination-tokyo">
+            <img class="destination-photo" src="img/717538-1920x1080-desktop-1080p-tokyo-japan-background-photo.jpg" alt="Токио">
+            <div class="destination-info">
+                <div>
+                    <h3>Токио</h3>
+                    <p>Япония · Город контрастов</p>
+                </div>
+                <span>от 35 000 ₽</span>
+            </div>
+        </article>
+
+        <article class="destination-card destination-istanbul">
+            <img class="destination-photo" src="img/5ce77b313a041f6ab7b2e2cd1314fec6.jpg" alt="Стамбул">
+            <div class="destination-info">
+                <div>
+                    <h3>Стамбул</h3>
+                    <p>Турция · Между двух миров</p>
+                </div>
+                <span>от 12 000 ₽</span>
+            </div>
+        </article>
+
+    </div>
+</section>
+```
 
     <section class="about-section" id="about">
       <div class="about-image"><div class="about-stamp">GO<br>YOUR<br>WAY</div></div>
