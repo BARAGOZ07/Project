@@ -11,11 +11,10 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
   <link rel="stylesheet" href="css/animations.css">
-  <script src="js/main.js" defer></script>
-  <script src="js/menu.js" defer></script>
-  <script src="js/booking.js" defer></script>
-  <script src="js/slider.js" defer></script>
-  <script src="js/form.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/menu.js"></script>
+  <script type="module" src="js/booking.js"></script>
+  <script type="module" src="js/slider.js"></script>
 </head>
 <body>
   <header class="site-header" id="top">
@@ -163,25 +162,7 @@
 
   <footer class="site-footer"><a class="logo footer-logo" href="#top"><span class="logo-mark">✈</span>travel<span>way</span></a><p>Открывай мир в своём ритме.</p><span>© 2026 TravelWay. Учебный проект.</span></footer>
 
-  <div class="modal" id="feedbackPopup" aria-hidden="true">
-    <div class="modal-backdrop" data-close-form></div>
-    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="closeFeedback" type="button" aria-label="Закрыть окно">×</button>
-      <span class="section-kicker">TRAVELWAY SUPPORT</span><h2 id="modalTitle">Давай обсудим<br><em>твоё путешествие.</em></h2>
-      <p class="modal-intro">Оставь контакты и сообщение — мы свяжемся с тобой.</p>
-      <form id="feedbackForm" novalidate>
-        <div class="form-grid">
-          <label>ФИО<input name="fullname" type="text" placeholder="Иванов Иван Иванович" required></label>
-          <label>Email<input name="email" type="email" placeholder="name@example.com" required></label>
-          <label>Телефон<input name="phone" type="tel" placeholder="79991234567" required></label>
-          <label>Организация<input name="organization" type="text" placeholder="Название организации"></label>
-        </div>
-        <label class="message-label">Сообщение<textarea name="message" rows="3" placeholder="Расскажи, чем мы можем помочь..." required></textarea></label>
-        <label class="consent-label"><input name="consent" type="checkbox" required><span>Согласен на обработку персональных данных</span></label>
-        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-        <button class="primary-button submit-button" type="submit">Отправить сообщение <span>↗</span></button>
-      </form>
-    </section>
-  </div>
+  <div id="react-root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>

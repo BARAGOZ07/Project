@@ -25,3 +25,11 @@
     justify-content: space-between;
     align-items: center;
 }
+
+/* React contact form state messages */
+.form-status.error{color:#b43d3d}
+.form-status.success{color:#23805e}
+.form-status.loading{color:var(--blue)}
+.submit-button:disabled{opacity:.7;cursor:wait}
+.loading-dot{display:inline-block;animation:travelway-pulse .8s ease-in-out infinite alternate}
+@keyframes travelway-pulse{from{opacity:.25;transform:scale(.75)}to{opacity:1;transform:scale(1.15)}}
