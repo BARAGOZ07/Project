@@ -1,0 +1,4 @@
+/* Дополнительные переходы и состояния анимации */
+.destination-card,.offer-card{transition:transform .25s ease,box-shadow .25s ease}.destination-card:hover,.offer-card:hover{transform:translateY(-5px);box-shadow:0 15px 35px rgba(23,43,59,.12)}
+.modal.is-open .modal-backdrop{opacity:1}.modal.is-open .modal-panel{opacity:1;transform:scale(1)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
