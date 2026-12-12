@@ -162,5 +162,36 @@
 
   <footer class="site-footer"><a class="logo footer-logo" href="#top"><span class="logo-mark">✈</span>travel<span>way</span></a><p>Открывай мир в своём ритме.</p><span>© 2026 TravelWay. Учебный проект.</span></footer>
 
+  <div class="contact-modal" id="contactModal">
+  <div class="modal-overlay" data-close-form></div>
+
+  <div class="modal-content">
+    <button class="modal-close" type="button" data-close-form aria-label="Закрыть">×</button>
+
+    <span class="section-kicker">МЫ НА СВЯЗИ</span>
+    <h2>Давай обсудим<br><em>твоё путешествие.</em></h2>
+    <p>Оставь сообщение, и мы свяжемся с тобой.</p>
+
+    <form id="contactForm">
+      <label>
+        Имя
+        <input type="text" name="name" placeholder="Твоё имя" required>
+      </label>
+
+      <label>
+        Электронная почта
+        <input type="email" name="email" placeholder="example@mail.com" required>
+      </label>
+
+      <label>
+        Сообщение
+        <textarea name="message" placeholder="Расскажи, чем мы можем помочь..." required></textarea>
+      </label>
+
+      <button type="submit" class="search-button">Отправить сообщение ↗</button>
+      <div id="contactStatus" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
 </body>
 </html>
